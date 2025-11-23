@@ -1,0 +1,129 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Web-b-n-c-ph-MVC-.NET8-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\web-b-n-c-ph-mvc-.net8-master\\scoffee\\data\\roleuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\data\\roleuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\web-b-n-c-ph-mvc-.net8-master\\scoffee\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\web-b-n-c-ph-mvc-.net8-master\\scoffee\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\web-b-n-c-ph-mvc-.net8-master\\scoffee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\web-b-n-c-ph-mvc-.net8-master\\scoffee\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RoleUser.cs",
+              "DocumentMoniker": "D:\\Web-b-n-c-ph-MVC-.NET8-master\\SCoffee\\Data\\RoleUser.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Data\\RoleUser.cs",
+              "ToolTip": "D:\\Web-b-n-c-ph-MVC-.NET8-master\\SCoffee\\Data\\RoleUser.cs",
+              "RelativeToolTip": "SCoffee\\Data\\RoleUser.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAA2wCMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:40:33.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\Web-b-n-c-ph-MVC-.NET8-master\\SCoffee\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Models\\Role.cs",
+              "ToolTip": "D:\\Web-b-n-c-ph-MVC-.NET8-master\\SCoffee\\Models\\Role.cs",
+              "RelativeToolTip": "SCoffee\\Models\\Role.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:40:28.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Web-b-n-c-ph-MVC-.NET8-master\\SCoffee\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SCoffee\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Web-b-n-c-ph-MVC-.NET8-master\\SCoffee\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SCoffee\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T08:35:53.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Web-b-n-c-ph-MVC-.NET8-master\\SCoffee\\appsettings.json",
+              "RelativeDocumentMoniker": "SCoffee\\appsettings.json",
+              "ToolTip": "D:\\Web-b-n-c-ph-MVC-.NET8-master\\SCoffee\\appsettings.json",
+              "RelativeToolTip": "SCoffee\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T08:22:44.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Web-b-n-c-ph-MVC-.NET8-master\\SCoffee\\Program.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Program.cs",
+              "ToolTip": "D:\\Web-b-n-c-ph-MVC-.NET8-master\\SCoffee\\Program.cs",
+              "RelativeToolTip": "SCoffee\\Program.cs",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAAADoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T08:22:42.004Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,683 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Migrations\\20250701061034_addnewdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SCoffee\\Migrations\\20250701061034_addnewdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Migrations\\20250701060935_addnewdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SCoffee\\Migrations\\20250701060935_addnewdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\data\\scoffeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\data\\scoffeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\data\\roleuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\data\\roleuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\views\\shared\\_product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\views\\shared\\_product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\views\\product\\listproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\views\\product\\listproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\views\\product\\shop.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\views\\product\\shop.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\models\\services\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\models\\services\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\models\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\models\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\views\\product\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\views\\product\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\views\\product\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\views\\product\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\models\\domain\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\models\\domain\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\models\\services\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\models\\services\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\models\\domain\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\models\\domain\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\models\\domain\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\models\\domain\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\models\\domain\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\models\\domain\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\models\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\models\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\views\\shoppingcart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\views\\shoppingcart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\wwwroot\\assets\\bootstrap\\css\\bootstrap-reboot.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\wwwroot\\assets\\bootstrap\\css\\bootstrap-reboot.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\wwwroot\\assets\\bootstrap\\css\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\wwwroot\\assets\\bootstrap\\css\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\models\\interfaces\\ishoppingcartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\models\\interfaces\\ishoppingcartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\views\\contact\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\views\\contact\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\views\\order\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\views\\order\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\models\\services\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\models\\services\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\models\\interfaces\\icontactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\models\\interfaces\\icontactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|d:\\thuyen\u0027s project\\project web mvc\\scoffee\\scoffee\\views\\order\\checkoutcomplete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67141AD3-083E-48EE-83DA-4A60CB6E8D57}|SCoffee\\SCoffee.csproj|solutionrelative:scoffee\\views\\order\\checkoutcomplete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20250701061034_addnewdb.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Migrations\\20250701061034_addnewdb.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Migrations\\20250701061034_addnewdb.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Migrations\\20250701061034_addnewdb.cs",
+              "RelativeToolTip": "SCoffee\\Migrations\\20250701061034_addnewdb.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAswFkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T06:10:34.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20250701060935_addnewdatabase.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Migrations\\20250701060935_addnewdatabase.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Migrations\\20250701060935_addnewdatabase.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Migrations\\20250701060935_addnewdatabase.cs",
+              "RelativeToolTip": "SCoffee\\Migrations\\20250701060935_addnewdatabase.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T06:09:36.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RoleUser.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Data\\RoleUser.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Data\\RoleUser.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Data\\RoleUser.cs",
+              "RelativeToolTip": "SCoffee\\Data\\RoleUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T06:08:32.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Shop.cshtml",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Product\\Shop.cshtml",
+              "RelativeDocumentMoniker": "SCoffee\\Views\\Product\\Shop.cshtml",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Product\\Shop.cshtml",
+              "RelativeToolTip": "SCoffee\\Views\\Product\\Shop.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-17T04:01:24.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Models\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "SCoffee\\Models\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T03:56:17.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Product.cshtml",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Shared\\_Product.cshtml",
+              "RelativeDocumentMoniker": "SCoffee\\Views\\Shared\\_Product.cshtml",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Shared\\_Product.cshtml",
+              "RelativeToolTip": "SCoffee\\Views\\Shared\\_Product.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-17T04:01:17.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\appsettings.json",
+              "RelativeDocumentMoniker": "SCoffee\\appsettings.json",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\appsettings.json",
+              "RelativeToolTip": "SCoffee\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-18T02:23:04.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SCoffeeDbContext.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Data\\SCoffeeDbContext.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Data\\SCoffeeDbContext.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Data\\SCoffeeDbContext.cs",
+              "RelativeToolTip": "SCoffee\\Data\\SCoffeeDbContext.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAswFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T04:26:03.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ListProduct.cshtml",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Product\\ListProduct.cshtml",
+              "RelativeDocumentMoniker": "SCoffee\\Views\\Product\\ListProduct.cshtml",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Product\\ListProduct.cshtml",
+              "RelativeToolTip": "SCoffee\\Views\\Product\\ListProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-17T09:59:44.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Program.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Program.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Program.cs",
+              "RelativeToolTip": "SCoffee\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T03:52:50.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Product\\Detail.cshtml",
+              "RelativeDocumentMoniker": "SCoffee\\Views\\Product\\Detail.cshtml",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Product\\Detail.cshtml",
+              "RelativeToolTip": "SCoffee\\Views\\Product\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-17T09:54:51.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "SCoffee\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAcwLcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T03:55:19.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Services\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Models\\Services\\ProductRepository.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Services\\ProductRepository.cs",
+              "RelativeToolTip": "SCoffee\\Models\\Services\\ProductRepository.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T03:56:38.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "SCoffee\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T04:23:11.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Product\\Add.cshtml",
+              "RelativeDocumentMoniker": "SCoffee\\Views\\Product\\Add.cshtml",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Product\\Add.cshtml",
+              "RelativeToolTip": "SCoffee\\Views\\Product\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-17T09:57:26.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SCoffee\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "SCoffee\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-17T10:02:54.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Domain\\Product.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Models\\Domain\\Product.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Domain\\Product.cs",
+              "RelativeToolTip": "SCoffee\\Models\\Domain\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T03:57:13.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Services\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Models\\Services\\OrderRepository.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Services\\OrderRepository.cs",
+              "RelativeToolTip": "SCoffee\\Models\\Services\\OrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T09:47:12.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Domain\\Order.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Models\\Domain\\Order.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Domain\\Order.cs",
+              "RelativeToolTip": "SCoffee\\Models\\Domain\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T02:29:34.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Domain\\Contact.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Models\\Domain\\Contact.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Domain\\Contact.cs",
+              "RelativeToolTip": "SCoffee\\Models\\Domain\\Contact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T04:22:37.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Domain\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Models\\Domain\\OrderDetail.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Domain\\OrderDetail.cs",
+              "RelativeToolTip": "SCoffee\\Models\\Domain\\OrderDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T08:46:05.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SCoffee\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SCoffee\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-17T04:18:35.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SCoffee\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SCoffee\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-18T03:00:11.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Interfaces\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Models\\Interfaces\\IOrderRepository.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Interfaces\\IOrderRepository.cs",
+              "RelativeToolTip": "SCoffee\\Models\\Interfaces\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T04:24:35.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "SCoffee\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T02:38:52.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\ShoppingCart\\Index.cshtml",
+              "RelativeDocumentMoniker": "SCoffee\\Views\\ShoppingCart\\Index.cshtml",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\ShoppingCart\\Index.cshtml",
+              "RelativeToolTip": "SCoffee\\Views\\ShoppingCart\\Index.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAADgvxAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-18T02:22:11.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "SCoffee\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "SCoffee\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-17T11:37:38.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "SCoffee\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "SCoffee\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAACMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-17T03:45:07.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SCoffee\\Views\\Product\\Delete.cshtml",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "SCoffee\\Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-17T10:19:42.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "bootstrap.min.css",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\wwwroot\\assets\\bootstrap\\css\\bootstrap.min.css",
+              "RelativeDocumentMoniker": "SCoffee\\wwwroot\\assets\\bootstrap\\css\\bootstrap.min.css",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\wwwroot\\assets\\bootstrap\\css\\bootstrap.min.css",
+              "RelativeToolTip": "SCoffee\\wwwroot\\assets\\bootstrap\\css\\bootstrap.min.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-17T11:37:53.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "bootstrap-reboot.min.css",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\wwwroot\\assets\\bootstrap\\css\\bootstrap-reboot.min.css",
+              "RelativeDocumentMoniker": "SCoffee\\wwwroot\\assets\\bootstrap\\css\\bootstrap-reboot.min.css",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\wwwroot\\assets\\bootstrap\\css\\bootstrap-reboot.min.css",
+              "RelativeToolTip": "SCoffee\\wwwroot\\assets\\bootstrap\\css\\bootstrap-reboot.min.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-17T11:37:54.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "SCoffee\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "SCoffee\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwCIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-17T03:34:36.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "SCoffee\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "SCoffee\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvyMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-17T04:01:16.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "SCoffee\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "SCoffee\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-17T10:31:28.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IShoppingCartRepository.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Interfaces\\IShoppingCartRepository.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Models\\Interfaces\\IShoppingCartRepository.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Interfaces\\IShoppingCartRepository.cs",
+              "RelativeToolTip": "SCoffee\\Models\\Interfaces\\IShoppingCartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T10:20:52.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Contact\\Add.cshtml",
+              "RelativeDocumentMoniker": "SCoffee\\Views\\Contact\\Add.cshtml",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Contact\\Add.cshtml",
+              "RelativeToolTip": "SCoffee\\Views\\Contact\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-17T04:28:47.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Controllers\\ContactController.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "SCoffee\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T04:23:12.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Order\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "SCoffee\\Views\\Order\\Checkout.cshtml",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Order\\Checkout.cshtml",
+              "RelativeToolTip": "SCoffee\\Views\\Order\\Checkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-17T04:09:47.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ContactRepository.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Services\\ContactRepository.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Models\\Services\\ContactRepository.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Services\\ContactRepository.cs",
+              "RelativeToolTip": "SCoffee\\Models\\Services\\ContactRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T04:24:26.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IContactRepository.cs",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Interfaces\\IContactRepository.cs",
+              "RelativeDocumentMoniker": "SCoffee\\Models\\Interfaces\\IContactRepository.cs",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Models\\Interfaces\\IContactRepository.cs",
+              "RelativeToolTip": "SCoffee\\Models\\Interfaces\\IContactRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T04:24:02.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CheckoutComplete.cshtml",
+              "DocumentMoniker": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Order\\CheckoutComplete.cshtml",
+              "RelativeDocumentMoniker": "SCoffee\\Views\\Order\\CheckoutComplete.cshtml",
+              "ToolTip": "D:\\Thuyen\u0027s Project\\Project Web MVC\\SCoffee\\SCoffee\\Views\\Order\\CheckoutComplete.cshtml",
+              "RelativeToolTip": "SCoffee\\Views\\Order\\CheckoutComplete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-17T04:09:49.952Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
